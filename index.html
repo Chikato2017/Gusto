@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GUSTO — Restaurant &amp; Rooftop Lounge in Wuse, Abuja</title>
+    <meta
+      name="description"
+      content="Modern dining, all-you-can-eat feasts, happy-hour food, and private dining at M&amp;G Plaza, 42 Adetokunbo Ademola Cres, Wuse, Abuja."
+    />
+    <meta property="og:title" content="GUSTO — Restaurant &amp; Rooftop Lounge in Wuse, Abuja" />
+    <meta
+      property="og:description"
+      content="Modern dining, all-you-can-eat feasts, happy-hour food, and private dining at M&amp;G Plaza, 42 Adetokunbo Ademola Cres, Wuse, Abuja."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark" aria-label="GUSTO Home">GUSTO</a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="#experiences" class="nav-link">Experiences</a>
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#spaces" class="nav-link">Spaces</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#visit" class="nav-link">Hours &amp; Location</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-primary header-cta" data-open-reserve>
+            Reserve a Table
+          </button>
+          <button
+            type="button"
+            class="hamburger-btn"
+            id="hamburger-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="#experiences" class="mobile-nav-link">Experiences</a>
+          <a href="#menu" class="mobile-nav-link">Menu</a>
+          <a href="#spaces" class="mobile-nav-link">Spaces</a>
+          <a href="#gallery" class="mobile-nav-link">Gallery</a>
+          <a href="#visit" class="mobile-nav-link">Hours &amp; Location</a>
+          <div class="mobile-drawer-footer">
+            <button type="button" class="btn btn-primary btn-full" data-open-reserve>
+              Reserve a Table
+            </button>
+            <a href="tel:08096666344" class="mobile-phone-link">Call 0809 666 6344</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-media media-frame">
+          <img
+            src="images/unnamed__2__496ed71d.webp"
+            alt="Sunset over the GUSTO rooftop dining terrace at M&amp;G Plaza in Wuse, Abuja"
+            referrerpolicy="no-referrer"
+            class="hero-img"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-content-wrap">
+          <div class="hero-content">
+            <p class="hero-kicker">M&amp;G Plaza · Wuse, Abuja</p>
+            <h1 id="hero-title" class="hero-title">
+              Where Abuja dines from golden hour past midnight.
+            </h1>
+            <p class="hero-lead">
+              A contemporary dining room and open-air rooftop lounge serving flame-kissed grills,
+              hand-rolled sushi, and vibrant wok classics in the heart of Wuse.
+            </p>
+            <div class="hero-cta-row">
+              <button type="button" class="btn btn-primary btn-lg" data-open-reserve>
+                Reserve a Table
+              </button>
+              <a href="#menu" class="btn btn-ghost btn-lg">Explore the Menu</a>
+            </div>
+            <p class="hero-services-meta">
+              All you can eat <span aria-hidden="true">·</span> Happy-hour food
+              <span aria-hidden="true">·</span> Private dining room
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full-Width Hospitality Strip -->
+      <section class="hospitality-strip" aria-label="Essential Restaurant Details">
+        <div class="container strip-grid">
+          <div class="strip-item">
+            <span class="strip-label">Today&rsquo;s Hours</span>
+            <p class="strip-value" id="live-hours-value">Open Daily from 12 pm</p>
+            <p class="strip-sub" id="live-status-text">Checking schedule…</p>
+          </div>
+          <div class="strip-item">
+            <span class="strip-label">Location</span>
+            <p class="strip-value">M&amp;G Plaza, Wuse</p>
+            <p class="strip-sub">42 Adetokunbo Ademola Cres, Abuja</p>
+          </div>
+          <div class="strip-item">
+            <span class="strip-label">Dining Formats</span>
+            <p class="strip-value">All You Can Eat &amp; À La Carte</p>
+            <p class="strip-sub">Happy-hour food · Private dining room</p>
+          </div>
+          <div class="strip-item">
+            <span class="strip-label">Concierge &amp; Bookings</span>
+            <p class="strip-value">
+              <a href="tel:08096666344" class="inline-tel-link">0809 666 6344</a>
+            </p>
+            <p class="strip-sub">Walk-ins &amp; group reservations welcome</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Signature Experiences (Service Options) -->
+      <section class="section" id="experiences" aria-labelledby="experiences-title">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">Three Ways to Gather</p>
+              <h2 id="experiences-title" class="section-title">
+                Crafted for long lunches, rooftop sunsets, and private celebrations.
+              </h2>
+            </div>
+            <p class="section-intro">
+              Whether you are settling in for an endless tasting table or hosting an intimate evening
+              in our private room, every service is prepared to order.
+            </p>
+          </div>
+
+          <div class="bento-experiences">
+            <article class="exp-card exp-card-featured">
+              <div class="exp-media media-frame">
+                <img
+                  src="images/unnamed__3__ce147552.webp"
+                  alt="Chopsticks lifting a crispy tempura sushi roll with teriyaki glaze at GUSTO"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="exp-body">
+                <h3 class="exp-title">01. All You Can Eat</h3>
+                <p class="exp-desc">
+                  Unlimited rounds of hand-crafted maki, crispy tempura rolls, wok-seared plates, and
+                  signature starters served freshly plated straight to your table.
+                </p>
+                <p class="exp-meta">
+                  Daily 12:00 pm – 10:30 pm <span aria-hidden="true">·</span> Table-side service
+                </p>
+              </div>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-media media-frame">
+                <img
+                  src="images/unnamed__5__e65e7678.webp"
+                  alt="GUSTO rooftop lounge at night with illuminated botanical wall and DJ booth"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="exp-body">
+                <h3 class="exp-title">02. Happy-Hour Food &amp; Terrace</h3>
+                <p class="exp-desc">
+                  Watch the Wuse skyline shift from amber sunset to neon night with spiced small
+                  plates, crispy wings, and house pours on the rooftop deck.
+                </p>
+                <p class="exp-meta">
+                  Terrace Bar <span aria-hidden="true">·</span> Live DJ Weekend Evenings
+                </p>
+              </div>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-media media-frame">
+                <img
+                  src="images/unnamed__1__1053f364.webp"
+                  alt="Round marble dining table with royal blue velvet chairs and floral centerpiece inside GUSTO"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="exp-body">
+                <h3 class="exp-title">03. Private Dining Room</h3>
+                <p class="exp-desc">
+                  Reserve our signature round marble table and velvet-seated salon for birthdays,
+                  executive dinners, and bespoke multi-course menus.
+                </p>
+                <p class="exp-meta">
+                  8 to 16 Guests <span aria-hidden="true">·</span> Dedicated Host
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Interactive Menu Showcase -->
+      <section class="section section-surface" id="menu" aria-labelledby="menu-title">
+        <div class="container">
+          <div class="menu-header-row">
+            <div>
+              <p class="section-kicker">From the Kitchen &amp; Sushi Bar</p>
+              <h2 id="menu-title" class="section-title">Signature Dishes</h2>
+            </div>
+
+            <div class="menu-filter-bar" role="tablist" aria-label="Menu categories">
+              <button
+                type="button"
+                class="filter-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-menu-filter="all"
+              >
+                All Dishes
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-menu-filter="sushi"
+              >
+                Sushi &amp; Raw Bar
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-menu-filter="grill"
+              >
+                Grill &amp; Wok
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-menu-filter="happy-hour"
+              >
+                Happy Hour
+              </button>
+            </div>
+          </div>
+
+          <!-- Featured Visual Dishes -->
+          <div class="featured-dishes-grid" id="featured-dishes-grid">
+            <article class="dish-card" data-category="grill">
+              <div class="dish-media media-frame dish-media-portrait-crop">
+                <img
+                  src="images/unnamed__5__3a711932.jpg"
+                  alt="Char-grilled lobster tail on black slate with herb butter and spiced lime"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="dish-content">
+                <div class="dish-title-row">
+                  <h3 class="dish-title">Butter-Poached Lobster Tail</h3>
+                  <span class="dish-price">₦42,500</span>
+                </div>
+                <p class="dish-desc">
+                  Split Atlantic lobster tail basted in garlic-chive butter, served on warm stone
+                  slate with chili-dusted lime.
+                </p>
+                <p class="dish-meta">Grill &amp; Seafood <span aria-hidden="true">·</span> Chef&rsquo;s Reserve</p>
+              </div>
+            </article>
+
+            <article class="dish-card" data-category="sushi">
+              <div class="dish-media media-frame">
+                <img
+                  src="images/unnamed__6__6e7af126.webp"
+                  alt="Rainbow tobiko sushi roll topped with avocado and colorful roe on emerald ceramic plate"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="dish-content">
+                <div class="dish-title-row">
+                  <h3 class="dish-title">Emerald Tobiko Rainbow Roll</h3>
+                  <span class="dish-price">₦19,800</span>
+                </div>
+                <p class="dish-desc">
+                  Fresh salmon, cream cheese, and crisp cucumber wrapped in ripe avocado and crowned
+                  with four varieties of tobiko caviar.
+                </p>
+                <p class="dish-meta">Sushi Bar <span aria-hidden="true">·</span> All You Can Eat Eligible</p>
+              </div>
+            </article>
+
+            <article class="dish-card" data-category="sushi">
+              <div class="dish-media media-frame">
+                <img
+                  src="images/unnamed__3__ce147552.webp"
+                  alt="Crispy panko-fried sushi roll drizzled with teriyaki glaze and edible blossom"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="dish-content">
+                <div class="dish-title-row">
+                  <h3 class="dish-title">Crispy Tempura Blossom Roll</h3>
+                  <span class="dish-price">₦17,500</span>
+                </div>
+                <p class="dish-desc">
+                  Golden panko-crusted salmon maki finished with aged tare glaze, sesame, and crisp
+                  taro blossom petals.
+                </p>
+                <p class="dish-meta">Sushi Bar <span aria-hidden="true">·</span> All You Can Eat Eligible</p>
+              </div>
+            </article>
+
+            <article class="dish-card" data-category="grill">
+              <div class="dish-media media-frame">
+                <img
+                  src="images/unnamed__8__2873a50b.webp"
+                  alt="Wok-seared chicken strips with roasted cashews, bell peppers, and steamed jasmine rice"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="dish-content">
+                <div class="dish-title-row">
+                  <h3 class="dish-title">Roasted Cashew Wok Stir-Fry</h3>
+                  <span class="dish-price">₦21,000</span>
+                </div>
+                <p class="dish-desc">
+                  Caramelized soy-glazed tender strips tossed in a blazing wok with roasted cashews,
+                  sweet peppers, and fragrant jasmine rice.
+                </p>
+                <p class="dish-meta">Wok &amp; Mains <span aria-hidden="true">·</span> All You Can Eat Eligible</p>
+              </div>
+            </article>
+
+            <article class="dish-card" data-category="happy-hour">
+              <div class="dish-media media-frame dish-media-cocktail">
+                <img
+                  src="images/unnamed__7__d3d2c087.webp"
+                  alt="GUSTO sunset signature cocktail paired with crispy sesame wings on dark slate"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="dish-media-scrim" aria-hidden="true"></div>
+              </div>
+              <div class="dish-content">
+                <div class="dish-title-row">
+                  <h3 class="dish-title">Wuse Sunset Spritz &amp; Sesame Wings</h3>
+                  <span class="dish-price">₦16,500</span>
+                </div>
+                <p class="dish-desc">
+                  Crisp double-fried ginger-garlic wings paired with our chilled hibiscus, pineapple,
+                  and fresh mint terrace spritz.
+                </p>
+                <p class="dish-meta">Happy-Hour Food <span aria-hidden="true">·</span> Rooftop Special</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Editorial Menu Ledger -->
+          <div class="menu-ledger" id="menu-ledger">
+            <div class="ledger-header">
+              <h3 class="ledger-title">Full Tasting &amp; Happy-Hour Selection</h3>
+              <p class="ledger-note">All prices in NGN (₦) · Ask your server for the All-You-Can-Eat tasting pass</p>
+            </div>
+            <div class="ledger-grid" id="ledger-grid">
+              <div class="ledger-item" data-category="sushi">
+                <div class="ledger-item-main">
+                  <span class="ledger-item-name">Spicy Tuna Crispy Rice</span>
+                  <span class="ledger-item-desc">Seared sushi rice cubes, minced yellowfin tuna, jalapeño, truffle soy</span>
+                </div>
+                <span class="ledger-item-price">₦16,000</span>
+              </div>
+              <div class="ledger-item" data-category="sushi">
+                <div class="ledger-item-main">
+                  <span class="ledger-item-name">Abuja Dragon Maki</span>
+                  <span class="ledger-item-desc">Tempura prawn, avocado, roasted eel glaze, toasted sesame</span>
+                </div>
+                <span class="ledger-item-price">₦18,500</span>
+              </div>
+              <div class="ledger-item" data-category="grill">
+                <div class="ledger-item-main">
+                  <span class="ledger-item-name">Flame-Grilled Ribeye Steak (300g)</span>
+                  <span class="ledger-item-desc">Herb chimichurri, charred shallots, rosemary truffle fries</span>
+                </div>
+                <span class="ledger-item-price">₦38,000</span>
+              </div>
+              <div class="ledger-item" data-category="grill">
+                <div class="ledger-item-main">
+                  <span class="ledger-item-name">Suya-Spiced Lamb Chops</span>
+                  <span class="ledger-item-desc">Yaji crust, roasted garlic mash, honey-peppercorn jus</span>
+                </div>
+                <span class="ledger-item-price">₦34,500</span>
+              </div>
+              <div class="ledger-item" data-category="happy-hour">
+                <div class="ledger-item-main">
+                  <span class="ledger-item-name">Truffle Parmesan Edamame &amp; Calamari</span>
+                  <span class="ledger-item-desc">Crispy salt-and-pepper calamari rings with yuzu aioli</span>
+                </div>
+                <span class="ledger-item-price">₦13,500</span>
+              </div>
+              <div class="ledger-item" data-category="happy-hour">
+                <div class="ledger-item-main">
+                  <span class="ledger-item-name">Wagyu Beef Sliders (3 pcs)</span>
+                  <span class="ledger-item-desc">Brioche bun, caramelized onion jam, aged cheddar, house pickles</span>
+                </div>
+                <span class="ledger-item-price">₦15,500</span>
+              </div>
+              <div class="ledger-item" data-category="grill">
+                <div class="ledger-item-main">
+                  <span class="ledger-item-name">All-You-Can-Eat Tasting Pass</span>
+                  <span class="ledger-item-desc">Unlimited rounds of sushi rolls, wok plates, skewers, and happy-hour bites</span>
+                </div>
+                <span class="ledger-item-price">₦39,000</span>
+              </div>
+              <div class="ledger-item" data-category="happy-hour">
+                <div class="ledger-item-main">
+                  <span class="ledger-item-name">Ademola Gold Margarita &amp; Bao Trio</span>
+                  <span class="ledger-item-desc">Glazed pork or crispy mushroom bao buns with passionfruit tequila</span>
+                </div>
+                <span class="ledger-item-price">₦17,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Our Spaces & Architectural Identity -->
+      <section class="section" id="spaces" aria-labelledby="spaces-title">
+        <div class="container">
+          <div class="split-spaces">
+            <div class="split-spaces-media media-frame">
+              <img
+                src="images/unnamed__9__820a2fc6.webp"
+                alt="Backlit GUSTO signage mounted on fluted wood paneling beside a lush greenery wall"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="split-spaces-copy">
+              <p class="section-kicker">Inside M&amp;G Plaza</p>
+              <h2 id="spaces-title" class="section-title">
+                Architectural warmth meets open-air skyline energy.
+              </h2>
+              <p class="spaces-prose">
+                Step off Adetokunbo Ademola Crescent into fluted timber, botanical walls, and a
+                dining room built for conversation. Downstairs, velvet seating and hand-painted murals
+                frame intimate dinners and large round-table feasts. Upstairs, our pergola-covered
+                terrace opens directly to the Abuja breeze.
+              </p>
+              <div class="spaces-list">
+                <div class="spaces-row">
+                  <span class="spaces-row-title">The Main Salon</span>
+                  <span class="spaces-row-detail">Open kitchen view, gold pendant lighting, group marble tables</span>
+                </div>
+                <div class="spaces-row">
+                  <span class="spaces-row-title">Private Dining Room</span>
+                  <span class="spaces-row-detail">Lazy-Susan round table seating for celebrations &amp; business</span>
+                </div>
+                <div class="spaces-row">
+                  <span class="spaces-row-title">Rooftop Terrace &amp; Bar</span>
+                  <span class="spaces-row-detail">Sunset dining, happy-hour menu, late-night DJ booth till 12 am</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Visual Gallery -->
+      <section class="section section-surface" id="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">Atmosphere &amp; Craft</p>
+              <h2 id="gallery-title" class="section-title">Inside GUSTO</h2>
+            </div>
+            <p class="section-intro">
+              Select any photograph to inspect the dining rooms, rooftop terrace, and kitchen plates.
+            </p>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <button
+              type="button"
+              class="gallery-tile gallery-tile-wide"
+              data-lightbox-src="images/unnamed__4__e51d3122.webp"
+              data-lightbox-caption="Main dining hall with brick eye mural, gold-hat chandeliers, and lazy-Susan round table"
+            >
+              <img
+                src="images/unnamed__4__e51d3122.webp"
+                alt="Main dining hall at GUSTO with exposed brick mural, blue velvet chairs, and round table"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="gallery-caption">Main Dining Hall &amp; Mural Salon</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-tile"
+              data-lightbox-src="images/unnamed__2__496ed71d.webp"
+              data-lightbox-caption="Golden hour sunlight pouring across the rooftop terrace at M&G Plaza"
+            >
+              <img
+                src="images/unnamed__2__496ed71d.webp"
+                alt="Golden hour rooftop dining terrace at GUSTO overlooking Wuse, Abuja"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="gallery-caption">Sunset Rooftop Terrace</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-tile"
+              data-lightbox-src="images/unnamed__5__e65e7678.webp"
+              data-lightbox-caption="After-dark rooftop lounge with illuminated GUSTO botanical wall and DJ set"
+            >
+              <img
+                src="images/unnamed__5__e65e7678.webp"
+                alt="Nighttime rooftop lounge at GUSTO with neon rings and DJ booth"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="gallery-caption">After-Dark Rooftop Lounge</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-tile"
+              data-lightbox-src="images/unnamed__1__1053f364.webp"
+              data-lightbox-caption="Private dining round table with botanical centerpiece and royal blue velvet seating"
+            >
+              <img
+                src="images/unnamed__1__1053f364.webp"
+                alt="Private dining round marble table with botanical centerpiece"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="gallery-caption">Private Dining Table</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-tile"
+              data-lightbox-src="images/unnamed__9__820a2fc6.webp"
+              data-lightbox-caption="The iconic backlit GUSTO fluted timber entrance wall"
+            >
+              <img
+                src="images/unnamed__9__820a2fc6.webp"
+                alt="Backlit GUSTO signage on fluted wood wall"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="gallery-caption">M&amp;G Plaza Entrance</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-tile"
+              data-lightbox-src="images/unnamed__5__3a711932.jpg"
+              data-lightbox-caption="Butter-poached Atlantic lobster tail plated on black slate"
+            >
+              <img
+                src="images/unnamed__5__3a711932.jpg"
+                alt="Grilled lobster tail with herb butter on black slate"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="gallery-caption">Signature Lobster Tail</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-tile"
+              data-lightbox-src="images/unnamed__6__6e7af126.webp"
+              data-lightbox-caption="Emerald Tobiko Rainbow Roll served fresh from the sushi counter"
+            >
+              <img
+                src="images/unnamed__6__6e7af126.webp"
+                alt="Colorful sushi roll with tobiko roe on emerald platter"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="gallery-caption">Sushi Bar Craft</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-tile"
+              data-lightbox-src="images/unnamed__8__2873a50b.webp"
+              data-lightbox-caption="Roasted cashew stir-fry and steamed jasmine rice served family-style"
+            >
+              <img
+                src="images/unnamed__8__2873a50b.webp"
+                alt="Overhead view of cashew chicken stir-fry and jasmine rice"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="gallery-caption">Wok-Fired Mains</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Hours, Location & Reservations -->
+      <section class="section" id="visit" aria-labelledby="visit-title">
+        <div class="container">
+          <div class="visit-grid">
+            <!-- Left: Hours & Address -->
+            <div class="visit-info-panel">
+              <p class="section-kicker">Plan Your Visit</p>
+              <h2 id="visit-title" class="section-title">Hours &amp; Location</h2>
+
+              <div class="address-block">
+                <div class="address-row">
+                  <span class="address-label">Located In</span>
+                  <p class="address-value">M&amp;G Plaza</p>
+                </div>
+                <div class="address-row">
+                  <span class="address-label">Address</span>
+                  <p class="address-value" id="restaurant-address">
+                    42 Adetokunbo Ademola Cres, Wuse, Abuja 904101, Federal Capital Territory
+                  </p>
+                </div>
+                <div class="address-row">
+                  <span class="address-label">Phone</span>
+                  <p class="address-value">
+                    <a href="tel:08096666344" class="inline-tel-link">0809 666 6344</a>
+                  </p>
+                </div>
+                <div class="address-actions">
+                  <button type="button" class="btn btn-secondary" id="copy-address-btn">
+                    Copy Address
+                  </button>
+                  <a
+                    href="https://maps.google.com/?q=42+Adetokunbo+Ademola+Cres,+Wuse,+Abuja+904101"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-ghost"
+                  >
+                    Open in Maps
+                  </a>
+                </div>
+                <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+              </div>
+
+              <div class="hours-block">
+                <div class="hours-header">
+                  <h3 class="hours-heading">Opening Hours</h3>
+                  <span class="hours-status-label" id="table-status-badge">Open Daily</span>
+                </div>
+                <table class="hours-table" aria-label="GUSTO weekly opening hours">
+                  <tbody>
+                    <tr data-day="1">
+                      <th scope="row">Monday</th>
+                      <td>12:00 pm – 11:00 pm</td>
+                    </tr>
+                    <tr data-day="2">
+                      <th scope="row">Tuesday</th>
+                      <td>12:00 pm – 11:00 pm</td>
+                    </tr>
+                    <tr data-day="3">
+                      <th scope="row">Wednesday</th>
+                      <td>12:00 pm – 11:00 pm</td>
+                    </tr>
+                    <tr data-day="4">
+                      <th scope="row">Thursday</th>
+                      <td>12:00 pm – 11:00 pm</td>
+                    </tr>
+                    <tr data-day="5">
+                      <th scope="row">Friday</th>
+                      <td>12:00 pm – 12:00 am</td>
+                    </tr>
+                    <tr data-day="6">
+                      <th scope="row">Saturday</th>
+                      <td>12:00 pm – 12:00 am</td>
+                    </tr>
+                    <tr data-day="0">
+                      <th scope="row">Sunday</th>
+                      <td>12:00 pm – 12:00 am</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Right: Inline Reservation Form -->
+            <div class="reservation-panel">
+              <div class="reservation-card">
+                <p class="section-kicker">Book a Table</p>
+                <h3 class="reservation-heading">Reserve Your Experience</h3>
+                <p class="reservation-sub">
+                  Request seating for All You Can Eat, Happy-Hour Terrace tables, or our Private
+                  Dining Room.
+                </p>
+
+                <form id="inline-reserve-form" class="reserve-form" novalidate>
+                  <div class="form-row-2">
+                    <div class="form-field">
+                      <label for="res-name">Full Name</label>
+                      <input
+                        id="res-name"
+                        name="name"
+                        type="text"
+                        placeholder="Adaeze Okafor"
+                        required
+                      />
+                    </div>
+                    <div class="form-field">
+                      <label for="res-phone">Phone Number</label>
+                      <input
+                        id="res-phone"
+                        name="phone"
+                        type="tel"
+                        placeholder="0809 666 6344"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="form-row-2">
+                    <div class="form-field">
+                      <label for="res-date">Date</label>
+                      <input id="res-date" name="date" type="date" required />
+                    </div>
+                    <div class="form-field">
+                      <label for="res-time">Seating Time</label>
+                      <select id="res-time" name="time" required></select>
+                    </div>
+                  </div>
+
+                  <div class="form-row-2">
+                    <div class="form-field">
+                      <label for="res-guests">Party Size</label>
+                      <select id="res-guests" name="guests" required>
+                        <option value="2">2 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="8">8 Guests</option>
+                        <option value="10">10+ Guests (Private Room)</option>
+                      </select>
+                    </div>
+                    <div class="form-field">
+                      <label for="res-option">Dining Option</label>
+                      <select id="res-option" name="option" required>
+                        <option value="All You Can Eat">All You Can Eat</option>
+                        <option value="Happy-Hour Food">Happy-Hour Food &amp; Terrace</option>
+                        <option value="Private Dining Room">Private Dining Room</option>
+                        <option value="À La Carte Dinner">À La Carte Dinner</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="res-notes">Special Requests (Optional)</label>
+                    <input
+                      id="res-notes"
+                      name="notes"
+                      type="text"
+                      placeholder="Rooftop sunset table, birthday setup, or dietary preferences"
+                    />
+                  </div>
+
+                  <p class="form-error" id="inline-form-error" role="alert"></p>
+
+                  <button type="submit" class="btn btn-primary btn-full btn-lg">
+                    Confirm Reservation Request
+                  </button>
+                </form>
+
+                <div class="reserve-success" id="inline-reserve-success" hidden>
+                  <p class="success-kicker">Request Received</p>
+                  <h4 class="success-title">We look forward to hosting you at GUSTO.</h4>
+                  <p class="success-details" id="inline-success-details"></p>
+                  <button type="button" class="btn btn-secondary" id="inline-reset-btn">
+                    Make Another Request
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand-wordmark">GUSTO</a>
+          <p class="footer-address">
+            M&amp;G Plaza · 42 Adetokunbo Ademola Cres, Wuse, Abuja 904101, FCT
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="#experiences">Experiences</a>
+          <a href="#menu">Menu</a>
+          <a href="#spaces">Spaces</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#visit">Hours &amp; Location</a>
+        </nav>
+
+        <div class="footer-meta">
+          <a href="tel:08096666344" class="inline-tel-link">0809 666 6344</a>
+          <span aria-hidden="true">·</span>
+          <span>&copy; <span id="current-year">2026</span> GUSTO Abuja</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Reservation Modal -->
+    <div
+      class="modal-backdrop"
+      id="reserve-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <p class="section-kicker">M&amp;G Plaza · Wuse, Abuja</p>
+            <h2 id="modal-title" class="modal-title">Reserve a Table at GUSTO</h2>
+          </div>
+          <button
+            type="button"
+            class="icon-close-btn"
+            id="modal-close-btn"
+            aria-label="Close reservation dialog"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <form id="modal-reserve-form" class="reserve-form" novalidate>
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="m-name">Full Name</label>
+              <input id="m-name" name="name" type="text" placeholder="Chidi Nwosu" required />
+            </div>
+            <div class="form-field">
+              <label for="m-phone">Phone Number</label>
+              <input id="m-phone" name="phone" type="tel" placeholder="0809 666 6344" required />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="m-date">Date</label>
+              <input id="m-date" name="date" type="date" required />
+            </div>
+            <div class="form-field">
+              <label for="m-time">Seating Time</label>
+              <select id="m-time" name="time" required></select>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="m-guests">Party Size</label>
+              <select id="m-guests" name="guests" required>
+                <option value="2">2 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="8">8 Guests</option>
+                <option value="10">10+ Guests (Private Room)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="m-option">Dining Option</label>
+              <select id="m-option" name="option" required>
+                <option value="All You Can Eat">All You Can Eat</option>
+                <option value="Happy-Hour Food">Happy-Hour Food &amp; Terrace</option>
+                <option value="Private Dining Room">Private Dining Room</option>
+                <option value="À La Carte Dinner">À La Carte Dinner</option>
+              </select>
+            </div>
+          </div>
+
+          <p class="form-error" id="modal-form-error" role="alert"></p>
+
+          <button type="submit" class="btn btn-primary btn-full btn-lg">
+            Complete Booking Request
+          </button>
+        </form>
+
+        <div class="reserve-success" id="modal-reserve-success" hidden>
+          <p class="success-kicker">Confirmed</p>
+          <h3 class="success-title">Your table request is logged with our Wuse host desk.</h3>
+          <p class="success-details" id="modal-success-details"></p>
+          <button type="button" class="btn btn-secondary" id="modal-done-btn">Done</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Lightbox -->
+    <div
+      class="lightbox-backdrop"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Photo gallery viewer"
+      hidden
+    >
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightbox-close"
+        aria-label="Close image viewer"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <button
+        type="button"
+        class="lightbox-nav lightbox-prev"
+        id="lightbox-prev"
+        aria-label="Previous photo"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+
+      <button
+        type="button"
+        class="lightbox-nav lightbox-next"
+        id="lightbox-next"
+        aria-label="Next photo"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
